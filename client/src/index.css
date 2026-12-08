@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #FDF8F0;
+    color: #3E2210;
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Kannada', system-ui, sans-serif;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Playfair Display', 'Noto Sans Kannada', Georgia, serif;
+  }
+}
+
+.folk-card {
+  @apply bg-white/90 border border-warm-sand rounded-2xl shadow-sm transition-all duration-200;
+}
+
+.folk-card:hover {
+  @apply shadow-md border-saffron/40;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-saffron text-white font-semibold shadow-sm hover:bg-orange-700 active:scale-[0.99] transition-all disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-deep-purple text-white font-semibold shadow-sm hover:bg-royal-plum active:scale-[0.99] transition-all disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.btn-outline {
+  @apply inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl border-2 border-warm-sand bg-cream text-folk-brown font-semibold hover:border-saffron hover:text-saffron transition-all disabled:opacity-50 disabled:cursor-not-allowed;
+}

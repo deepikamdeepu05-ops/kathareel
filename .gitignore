@@ -1,0 +1,27 @@
+node_modules/
+client/node_modules/
+server/node_modules/
+client/dist/
+.env
+server/.env
+server/data/stories.json
+server/generated/
+*.log
+.DS_Store
+
+# Dependencies and build files
+node_modules/
+client/node_modules/
+server/node_modules/
+dist/
+client/dist/
+
+# Environment secrets
+.env*
+!.env.example
+client/.env*
+server/.env*
+
+# Generated files
+server/generated/
+*.log
